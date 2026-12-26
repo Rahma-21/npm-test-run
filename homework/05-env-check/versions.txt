@@ -13,3 +13,6 @@
 
 paste the result of node -v here
 paste the result of npm -v here
+
+node -v : v26.13.1
+npm -v : 11.20.0

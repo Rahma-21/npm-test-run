@@ -9,8 +9,8 @@
 // node index.js  ->  Ana is 25 and true
 
 const userName: string = "Ana";
-let age: number = "25";
-const isStudent: boolean = "yes";
+let age: number = 25;
+const isStudent: boolean = true;
 
 function describe(name: string, years: number): string {
   return name + " is " + years;

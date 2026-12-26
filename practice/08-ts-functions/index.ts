@@ -11,15 +11,15 @@
 // HELLO!
 // true
 
-function total(price, count) {
+function total(price :number, count  :number) {
   return price * count;
 }
 
-function shout(text) {
+function shout(text:string) {
   return text.toUpperCase() + "!";
 }
 
-function isAdult(age) {
+function isAdult(age :number) {
   return age >= 18;
 }
 

@@ -13,10 +13,9 @@
 
 const prices = [10, 25, 5];
 let total = 0;
-const tax = 0.05;
 
 for (const price of prices) {
-  totl = total + price;
+  total = total + price;
 }
 
 console.log("Total: " + total);

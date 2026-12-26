@@ -15,9 +15,9 @@ function double(value: number): number {
   return value * 2;
 }
 
-function greet(name) {
+function greet(name:string) {
   return "Hello, " + name;
 }
 
-console.log(double("21"));
+console.log(double(21));
 console.log(greet("Ana"));

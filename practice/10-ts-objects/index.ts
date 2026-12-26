@@ -11,6 +11,7 @@
 // Max (17)
 
 // Write the type User here.
+  type User = {name: string; age: number; nickname?: string;}
 
 const users: User[] = [
   { name: "Ana", age: 25, nickname: "An" },
@@ -18,5 +19,5 @@ const users: User[] = [
 ];
 
 for (const user of users) {
-  console.log(user.nmae + " (" + user.age + ")");
+  console.log(user.name + " (" + user.age + ")");
 }
